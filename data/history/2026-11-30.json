@@ -1,0 +1,477 @@
+{
+ "date": "2026-11-30",
+ "weekly": [
+  {
+   "name": "mvanhorn/last30days-skill",
+   "gain": 4898,
+   "total": 77680,
+   "forks": 6971,
+   "lang": "Python",
+   "desc": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+   "period": "weekly"
+  },
+  {
+   "name": "kajisho5/ffmpeg-skill",
+   "gain": 3016,
+   "total": 12761,
+   "forks": 1038,
+   "lang": "Python",
+   "desc": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+   "period": "weekly"
+  },
+  {
+   "name": "google-labs-code/stitch-skills",
+   "gain": 2387,
+   "total": 14483,
+   "forks": 1759,
+   "lang": "TypeScript",
+   "desc": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+   "period": "weekly"
+  },
+  {
+   "name": "n8n-io/nod",
+   "gain": 2065,
+   "total": 5344,
+   "forks": 783,
+   "lang": "TypeScript",
+   "desc": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+   "period": "weekly"
+  },
+  {
+   "name": "alibaba/open-code-review",
+   "gain": 1958,
+   "total": 57315,
+   "forks": 4674,
+   "lang": "Go",
+   "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+   "period": "weekly"
+  },
+  {
+   "name": "meta/astryx",
+   "gain": 1803,
+   "total": 33945,
+   "forks": 2647,
+   "lang": "TypeScript",
+   "desc": "An open source design system that's fully customizable and agent ready",
+   "period": "weekly"
+  },
+  {
+   "name": "GoogleChrome/modern-web-guidance-src",
+   "gain": 1662,
+   "total": 11816,
+   "forks": 825,
+   "lang": "TypeScript",
+   "desc": "Keep your coding agent up to date with the latest web best practices",
+   "period": "weekly"
+  },
+  {
+   "name": "obsidianmd/obsidian-skills",
+   "gain": 1465,
+   "total": 55121,
+   "forks": 3920,
+   "lang": "Shell",
+   "desc": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
+   "period": "weekly"
+  },
+  {
+   "name": "backnotprop/plannotator",
+   "gain": 1370,
+   "total": 15735,
+   "forks": 1450,
+   "lang": "TypeScript",
+   "desc": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+   "period": "weekly"
+  },
+  {
+   "name": "tradermonty/claude-trading-skills",
+   "gain": 1220,
+   "total": 9121,
+   "forks": 1561,
+   "lang": "Python",
+   "desc": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+   "period": "weekly"
+  },
+  {
+   "name": "we-promise/sure",
+   "gain": 1190,
+   "total": 18485,
+   "forks": 1602,
+   "lang": "Ruby",
+   "desc": "The personal finance app for everyone (by everyone)",
+   "period": "weekly"
+  },
+  {
+   "name": "dream-num/univer",
+   "gain": 1068,
+   "total": 32177,
+   "forks": 2864,
+   "lang": "TypeScript",
+   "desc": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
+   "period": "weekly"
+  },
+  {
+   "name": "ChromeDevTools/chrome-devtools-mcp",
+   "gain": 1061,
+   "total": 59874,
+   "forks": 4842,
+   "lang": "TypeScript",
+   "desc": "Chrome DevTools for coding agents",
+   "period": "weekly"
+  },
+  {
+   "name": "ag-ui-protocol/ag-ui",
+   "gain": 1035,
+   "total": 22192,
+   "forks": 2149,
+   "lang": "TypeScript",
+   "desc": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+   "period": "weekly"
+  },
+  {
+   "name": "pookjw/HermesEnabler",
+   "gain": 251,
+   "total": 2654,
+   "forks": 213,
+   "lang": "Objective-C",
+   "desc": "Enable Hermès Watch Faces on any Apple Watch devices",
+   "period": "weekly"
+  }
+ ],
+ "daily": [
+  {
+   "name": "elementalsouls/Claude-BugHunter",
+   "gain": 1221,
+   "total": 28979,
+   "forks": 2970,
+   "lang": "Python",
+   "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+   "period": "daily"
+  },
+  {
+   "name": "obra/superpowers",
+   "gain": 826,
+   "total": 330085,
+   "forks": 29412,
+   "lang": "Shell",
+   "desc": "An agentic skills framework & software development methodology that works.",
+   "period": "daily"
+  },
+  {
+   "name": "mjmirza/app-store-compliance",
+   "gain": 715,
+   "total": 9314,
+   "forks": 767,
+   "lang": "Shell",
+   "desc": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+   "period": "daily"
+  },
+  {
+   "name": "firecrawl/firecrawl",
+   "gain": 655,
+   "total": 213159,
+   "forks": 11326,
+   "lang": "TypeScript",
+   "desc": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+   "period": "daily"
+  },
+  {
+   "name": "HKUDS/CLI-Anything",
+   "gain": 622,
+   "total": 68385,
+   "forks": 6353,
+   "lang": "Python",
+   "desc": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+   "period": "daily"
+  },
+  {
+   "name": "XiaoYouChR/Ghost-Downloader-3",
+   "gain": 614,
+   "total": 21369,
+   "forks": 1444,
+   "lang": "Python",
+   "desc": "The only downloader you need. 下载器的集大成者。",
+   "period": "daily"
+  },
+  {
+   "name": "zhouxiaoka/autoclip",
+   "gain": 557,
+   "total": 18888,
+   "forks": 2697,
+   "lang": "Python",
+   "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+   "period": "daily"
+  },
+  {
+   "name": "mvanhorn/last30days-skill",
+   "gain": 552,
+   "total": 77680,
+   "forks": 6971,
+   "lang": "Python",
+   "desc": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+   "period": "daily"
+  },
+  {
+   "name": "cathrynlavery/diagram-design",
+   "gain": 530,
+   "total": 75678,
+   "forks": 5205,
+   "lang": "HTML",
+   "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+   "period": "daily"
+  },
+  {
+   "name": "toeverything/AFFiNE",
+   "gain": 458,
+   "total": 80487,
+   "forks": 6005,
+   "lang": "TypeScript",
+   "desc": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+   "period": "daily"
+  },
+  {
+   "name": "jingyaogong/minimind",
+   "gain": 353,
+   "total": 73187,
+   "forks": 9664,
+   "lang": "Python",
+   "desc": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+   "period": "daily"
+  },
+  {
+   "name": "google-labs-code/stitch-skills",
+   "gain": 332,
+   "total": 14483,
+   "forks": 1759,
+   "lang": "TypeScript",
+   "desc": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+   "period": "daily"
+  },
+  {
+   "name": "Tracer-Cloud/opensre",
+   "gain": 309,
+   "total": 16788,
+   "forks": 2276,
+   "lang": "Python",
+   "desc": "The open-source agent for CI/CD reliability.",
+   "period": "daily"
+  },
+  {
+   "name": "cursor/plugins",
+   "gain": 175,
+   "total": 20445,
+   "forks": 2389,
+   "lang": "TypeScript",
+   "desc": "Cursor plugin specification and official plugins",
+   "period": "daily"
+  },
+  {
+   "name": "openvinotoolkit/openvino",
+   "gain": 101,
+   "total": 13202,
+   "forks": 3929,
+   "lang": "C++",
+   "desc": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+   "period": "daily"
+  },
+  {
+   "name": "nginx/nginx",
+   "gain": 94,
+   "total": 33909,
+   "forks": 8592,
+   "lang": "C",
+   "desc": "The official NGINX Open Source repository.",
+   "period": "daily"
+  }
+ ],
+ "monthly": [
+  {
+   "name": "pingdotgg/t3code",
+   "gain": 52556,
+   "total": 84232,
+   "forks": 14761,
+   "lang": "TypeScript",
+   "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
+   "period": "monthly"
+  },
+  {
+   "name": "Ebony-Vinyl/dsh-our-free-model",
+   "gain": 43076,
+   "total": 90885,
+   "forks": 2581,
+   "lang": "JavaScript",
+   "desc": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+   "period": "monthly"
+  },
+  {
+   "name": "cloudflare/security-audit-skill",
+   "gain": 27928,
+   "total": 80216,
+   "forks": 5458,
+   "lang": "JavaScript",
+   "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+   "period": "monthly"
+  },
+  {
+   "name": "pbakaus/impeccable",
+   "gain": 24980,
+   "total": 119109,
+   "forks": 7138,
+   "lang": "Rust",
+   "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+   "period": "monthly"
+  },
+  {
+   "name": "sherlock-project/sherlock",
+   "gain": 24380,
+   "total": 119383,
+   "forks": 13610,
+   "lang": "Python",
+   "desc": "Hunt down social media accounts by username across social networks",
+   "period": "monthly"
+  },
+  {
+   "name": "elementalsouls/Claude-BugHunter",
+   "gain": 22883,
+   "total": 28979,
+   "forks": 2970,
+   "lang": "Python",
+   "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+   "period": "monthly"
+  },
+  {
+   "name": "milind-soni/OpenMausBot",
+   "gain": 22104,
+   "total": 29158,
+   "forks": 4144,
+   "lang": "TypeScript",
+   "desc": "Open-source Grok Bot alternative with a virtual machine that bots can use",
+   "period": "monthly"
+  },
+  {
+   "name": "Nutlope/hallmark",
+   "gain": 21544,
+   "total": 63144,
+   "forks": 3501,
+   "lang": "CSS",
+   "desc": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
+   "period": "monthly"
+  },
+  {
+   "name": "yetone/magpie",
+   "gain": 18389,
+   "total": 43394,
+   "forks": 3989,
+   "lang": "Go",
+   "desc": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+   "period": "monthly"
+  },
+  {
+   "name": "anthropics/skills",
+   "gain": 18120,
+   "total": 202453,
+   "forks": 23694,
+   "lang": "Python",
+   "desc": "Public repository for Agent Skills",
+   "period": "monthly"
+  },
+  {
+   "name": "heygen-com/hyperframes",
+   "gain": 17617,
+   "total": 92882,
+   "forks": 8683,
+   "lang": "TypeScript",
+   "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+   "period": "monthly"
+  },
+  {
+   "name": "thedotmack/claude-mem",
+   "gain": 16982,
+   "total": 120709,
+   "forks": 10502,
+   "lang": "TypeScript",
+   "desc": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
+   "period": "monthly"
+  },
+  {
+   "name": "HKUDS/DeepTutor",
+   "gain": 15346,
+   "total": 64371,
+   "forks": 7761,
+   "lang": "Python",
+   "desc": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/ .",
+   "period": "monthly"
+  },
+  {
+   "name": "vercel-labs/agent-browser",
+   "gain": 9951,
+   "total": 54692,
+   "forks": 3813,
+   "lang": "Rust",
+   "desc": "Browser automation CLI for AI agents",
+   "period": "monthly"
+  },
+  {
+   "name": "AgriciDaniel/claude-seo",
+   "gain": 9620,
+   "total": 33371,
+   "forks": 4027,
+   "lang": "Python",
+   "desc": "Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/Excel reporting. 9 optional extensions for live SEO data.",
+   "period": "monthly"
+  },
+  {
+   "name": "kajisho5/ffmpeg-skill",
+   "gain": 8756,
+   "total": 12761,
+   "forks": 1038,
+   "lang": "Python",
+   "desc": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+   "period": "monthly"
+  },
+  {
+   "name": "Jakeschincariol/instagram-agent-skill",
+   "gain": 6697,
+   "total": 10467,
+   "forks": 1717,
+   "lang": "Python",
+   "desc": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
+   "period": "monthly"
+  },
+  {
+   "name": "backnotprop/plannotator",
+   "gain": 5980,
+   "total": 15735,
+   "forks": 1450,
+   "lang": "TypeScript",
+   "desc": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+   "period": "monthly"
+  },
+  {
+   "name": "google-labs-code/stitch-skills",
+   "gain": 5529,
+   "total": 14483,
+   "forks": 1759,
+   "lang": "TypeScript",
+   "desc": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+   "period": "monthly"
+  }
+ ],
+ "total_gain": 26449,
+ "flagged": [
+  "hedgerowriverbed/rustdesk-pro",
+  "cirquegilding2943/dont-splash-script-hub",
+  "RogelioVillanueva93/obsidian-utility",
+  "vellumkilnwork9432/net-snmp-portable",
+  "marblekilnwork/metamask-sniper-bot",
+  "enameldrift/gpt-fdisk-setup",
+  "lichencove/depth-incremental-script",
+  "forth288/code-blocks-session-manager",
+  "lupes37511/pkg-config-lite-setup",
+  "lenagoddard18/qbittorrent-pro",
+  "gateway2385/7-zip-pro",
+  "closure5573/facefusion-fp8",
+  "elderrampart/automatic1111-local-ai",
+  "bytecodeocaml/info-zip-setup"
+ ],
+ "new_total": 2403
+}
