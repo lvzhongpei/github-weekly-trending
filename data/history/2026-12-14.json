@@ -1,0 +1,435 @@
+{
+ "date": "2026-12-14",
+ "weekly": [
+  {
+   "name": "stablyai/orca",
+   "gain": 19830,
+   "total": 181862,
+   "forks": 11722,
+   "lang": "TypeScript",
+   "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "period": "weekly"
+  },
+  {
+   "name": "Niko1221/Strata",
+   "gain": 9653,
+   "total": 63126,
+   "forks": 7085,
+   "lang": "C++",
+   "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+   "period": "weekly"
+  },
+  {
+   "name": "magnitudedev/magnitude",
+   "gain": 8800,
+   "total": 19349,
+   "forks": 1632,
+   "lang": "Rust",
+   "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+   "period": "weekly"
+  },
+  {
+   "name": "hindsightai/hindsight",
+   "gain": 7709,
+   "total": 72886,
+   "forks": 9145,
+   "lang": "Python",
+   "desc": "Hindsight: Agent Memory That Learns",
+   "period": "weekly"
+  },
+  {
+   "name": "tt-a1i/archify",
+   "gain": 5253,
+   "total": 110012,
+   "forks": 7603,
+   "lang": "JavaScript",
+   "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+   "period": "weekly"
+  },
+  {
+   "name": "RinDig/icm-architect",
+   "gain": 5251,
+   "total": 12177,
+   "forks": 1045,
+   "lang": "Python",
+   "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+   "period": "weekly"
+  },
+  {
+   "name": "langbot-app/LangBot",
+   "gain": 4981,
+   "total": 24648,
+   "forks": 2563,
+   "lang": "Python",
+   "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+   "period": "weekly"
+  },
+  {
+   "name": "thesysdev/openui",
+   "gain": 4643,
+   "total": 23579,
+   "forks": 1645,
+   "lang": "TypeScript",
+   "desc": "The Open Standard for Generative UI",
+   "period": "weekly"
+  },
+  {
+   "name": "BitterSecurity/Decepticon",
+   "gain": 3924,
+   "total": 12993,
+   "forks": 2308,
+   "lang": "Python",
+   "desc": "Autonomous Hacking Agent for Red Team",
+   "period": "weekly"
+  },
+  {
+   "name": "mksglu/context-mode",
+   "gain": 3596,
+   "total": 39908,
+   "forks": 2827,
+   "lang": "JavaScript",
+   "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+   "period": "weekly"
+  },
+  {
+   "name": "jesdga95/basalt",
+   "gain": 3397,
+   "total": 6977,
+   "forks": 1170,
+   "lang": "C++",
+   "desc": "Local inference engine optimized for NVIDIA Blackwell",
+   "period": "weekly"
+  },
+  {
+   "name": "PurpleDoubleD/locally-uncensored",
+   "gain": 3362,
+   "total": 8896,
+   "forks": 1205,
+   "lang": "TypeScript",
+   "desc": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+   "period": "weekly"
+  },
+  {
+   "name": "unslothai/unsloth",
+   "gain": 2418,
+   "total": 83959,
+   "forks": 7939,
+   "lang": "Python",
+   "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+   "period": "weekly"
+  },
+  {
+   "name": "andrewyng/openworker",
+   "gain": 2385,
+   "total": 23529,
+   "forks": 3391,
+   "lang": "Python",
+   "desc": "",
+   "period": "weekly"
+  },
+  {
+   "name": "koala73/worldmonitor",
+   "gain": 2340,
+   "total": 94637,
+   "forks": 15015,
+   "lang": "TypeScript",
+   "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+   "period": "weekly"
+  },
+  {
+   "name": "ethanplusai/sellbird",
+   "gain": 2271,
+   "total": 11084,
+   "forks": 2213,
+   "lang": "Python",
+   "desc": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+   "period": "weekly"
+  },
+  {
+   "name": "xtool-org/xtool",
+   "gain": 1582,
+   "total": 18133,
+   "forks": 1262,
+   "lang": "Swift",
+   "desc": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+   "period": "weekly"
+  },
+  {
+   "name": "forcedotcom/sf-skills",
+   "gain": 404,
+   "total": 1616,
+   "forks": 568,
+   "lang": "Python",
+   "desc": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+   "period": "weekly"
+  }
+ ],
+ "daily": [
+  {
+   "name": "twobirdsfly/Hentai-Park",
+   "gain": 3388,
+   "total": 14073,
+   "forks": 1829,
+   "lang": "TypeScript",
+   "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+   "period": "daily"
+  },
+  {
+   "name": "heygen-com/hyperframes",
+   "gain": 2731,
+   "total": 102725,
+   "forks": 9748,
+   "lang": "TypeScript",
+   "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+   "period": "daily"
+  },
+  {
+   "name": "mksglu/context-mode",
+   "gain": 1524,
+   "total": 39908,
+   "forks": 2827,
+   "lang": "JavaScript",
+   "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+   "period": "daily"
+  },
+  {
+   "name": "abhinavxd/libredesk",
+   "gain": 773,
+   "total": 4625,
+   "forks": 622,
+   "lang": "Go",
+   "desc": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+   "period": "daily"
+  },
+  {
+   "name": "NousResearch/hermes-agent",
+   "gain": 676,
+   "total": 272014,
+   "forks": 62542,
+   "lang": "Python",
+   "desc": "The agent that grows with you",
+   "period": "daily"
+  },
+  {
+   "name": "KeygraphHQ/shannon",
+   "gain": 672,
+   "total": 53794,
+   "forks": 6547,
+   "lang": "TypeScript",
+   "desc": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+   "period": "daily"
+  },
+  {
+   "name": "AlexsJones/llmfit",
+   "gain": 553,
+   "total": 40551,
+   "forks": 2853,
+   "lang": "Rust",
+   "desc": "Hundreds of models & providers. One command to find what runs on your hardware.",
+   "period": "daily"
+  },
+  {
+   "name": "Alishahryar1/free-claude-code",
+   "gain": 500,
+   "total": 79648,
+   "forks": 12369,
+   "lang": "Python",
+   "desc": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+   "period": "daily"
+  },
+  {
+   "name": "Genymobile/scrcpy",
+   "gain": 165,
+   "total": 157487,
+   "forks": 14440,
+   "lang": "C",
+   "desc": "Display and control your Android device",
+   "period": "daily"
+  },
+  {
+   "name": "horizon-rust/horizon",
+   "gain": 131,
+   "total": 12301,
+   "forks": 2432,
+   "lang": "Rust",
+   "desc": "Minecraft 26.3 rewritten in Rust.",
+   "period": "daily"
+  },
+  {
+   "name": "openai/skills",
+   "gain": 99,
+   "total": 29653,
+   "forks": 2151,
+   "lang": "Python",
+   "desc": "Skills Catalog for Codex",
+   "period": "daily"
+  },
+  {
+   "name": "openai/openai-cookbook",
+   "gain": 70,
+   "total": 77949,
+   "forks": 13170,
+   "lang": "Jupyter Notebook",
+   "desc": "Examples and guides for using the OpenAI API",
+   "period": "daily"
+  },
+  {
+   "name": "qbittorrent/qBittorrent",
+   "gain": 40,
+   "total": 42486,
+   "forks": 5103,
+   "lang": "C++",
+   "desc": "qBittorrent BitTorrent client",
+   "period": "daily"
+  }
+ ],
+ "monthly": [
+  {
+   "name": "stablyai/orca",
+   "gain": 56134,
+   "total": 181862,
+   "forks": 11722,
+   "lang": "TypeScript",
+   "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "period": "monthly"
+  },
+  {
+   "name": "pingdotgg/t3code",
+   "gain": 40460,
+   "total": 100031,
+   "forks": 16865,
+   "lang": "TypeScript",
+   "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
+   "period": "monthly"
+  },
+  {
+   "name": "BaaRai/ARTEX",
+   "gain": 37476,
+   "total": 41002,
+   "forks": 14963,
+   "lang": "Go",
+   "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+   "period": "monthly"
+  },
+  {
+   "name": "elementalsouls/Claude-BugHunter",
+   "gain": 32751,
+   "total": 38278,
+   "forks": 3574,
+   "lang": "Python",
+   "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+   "period": "monthly"
+  },
+  {
+   "name": "obra/superpowers",
+   "gain": 24211,
+   "total": 337608,
+   "forks": 30147,
+   "lang": "Shell",
+   "desc": "An agentic skills framework & software development methodology that works.",
+   "period": "monthly"
+  },
+  {
+   "name": "mvanhorn/last30days-skill",
+   "gain": 16915,
+   "total": 84316,
+   "forks": 7628,
+   "lang": "Python",
+   "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+   "period": "monthly"
+  },
+  {
+   "name": "HKUDS/CLI-Anything",
+   "gain": 14691,
+   "total": 73413,
+   "forks": 6767,
+   "lang": "Python",
+   "desc": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+   "period": "monthly"
+  },
+  {
+   "name": "anthropics/skills",
+   "gain": 14288,
+   "total": 207933,
+   "forks": 24353,
+   "lang": "Python",
+   "desc": "Public repository for Agent Skills",
+   "period": "monthly"
+  },
+  {
+   "name": "jingyaogong/minimind",
+   "gain": 11869,
+   "total": 76909,
+   "forks": 10033,
+   "lang": "Python",
+   "desc": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+   "period": "monthly"
+  },
+  {
+   "name": "kajisho5/ffmpeg-skill",
+   "gain": 11037,
+   "total": 16615,
+   "forks": 1275,
+   "lang": "Python",
+   "desc": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+   "period": "monthly"
+  },
+  {
+   "name": "google-labs-code/stitch-skills",
+   "gain": 9345,
+   "total": 18050,
+   "forks": 1826,
+   "lang": "TypeScript",
+   "desc": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+   "period": "monthly"
+  },
+  {
+   "name": "cursor/plugins",
+   "gain": 7838,
+   "total": 24433,
+   "forks": 2848,
+   "lang": "TypeScript",
+   "desc": "Cursor plugin specification and official plugins",
+   "period": "monthly"
+  },
+  {
+   "name": "p-e-w/heretic",
+   "gain": 6723,
+   "total": 47081,
+   "forks": 9801,
+   "lang": "Python",
+   "desc": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+   "period": "monthly"
+  },
+  {
+   "name": "obsidianmd/obsidian-skills",
+   "gain": 6484,
+   "total": 58746,
+   "forks": 4087,
+   "lang": "Shell",
+   "desc": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
+   "period": "monthly"
+  },
+  {
+   "name": "LadybirdBrowser/ladybird",
+   "gain": 4770,
+   "total": 71673,
+   "forks": 3467,
+   "lang": "Rust",
+   "desc": "Truly independent web browser",
+   "period": "monthly"
+  },
+  {
+   "name": "arjun988/blender-skills",
+   "gain": 4691,
+   "total": 7659,
+   "forks": 658,
+   "lang": "TypeScript",
+   "desc": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
+   "period": "monthly"
+  }
+ ],
+ "total_gain": 91799,
+ "flagged": [],
+ "new_total": 458
+}
